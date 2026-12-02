@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-guardrail-lite"
+version = "0.1.0"
+description = "Deterministic AI input guardrails for Python"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["ai", "guardrails", "redaction", "pii", "prompt-injection"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/mkkotcherla/ai-guardrail-lite-python"
+Source = "https://github.com/mkkotcherla/ai-guardrail-lite-python"
+Issues = "https://github.com/mkkotcherla/ai-guardrail-lite-python/issues"
+Security = "https://github.com/mkkotcherla/ai-guardrail-lite-python/security/policy"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ai_guardrail_lite = ["py.typed"]
